@@ -1,3 +1,9 @@
+## [0.1.37](https://github.com/zextras/carbonio-search-ui/compare/v0.1.36...v0.1.37) (2026-12-02)
+
+### Other changes
+
+* require Node 24 for development and CI ([#268](https://github.com/zextras/carbonio-search-ui/issues/268)) ([11bc418](https://github.com/zextras/carbonio-search-ui/commit/11bc4185f13d2e884485eef1c4d662093192ce91))
+
 ## [0.1.36](https://github.com/zextras/carbonio-search-ui/compare/v0.1.35...v0.1.36) (2026-12-01)
 
 ### Other changes
