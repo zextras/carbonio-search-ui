@@ -1,3 +1,9 @@
+## [0.1.44](https://github.com/zextras/carbonio-search-ui/compare/v0.1.43...v0.1.44) (2026-12-21)
+
+### Other changes
+
+* **deps:** update dependency zextras/jenkins-lib-common to v5.6.10 ([#276](https://github.com/zextras/carbonio-search-ui/issues/276)) ([6554ef6](https://github.com/zextras/carbonio-search-ui/commit/6554ef68707bb626799893ef82445eeb62214161))
+
 ## [0.1.43](https://github.com/zextras/carbonio-search-ui/compare/v0.1.42...v0.1.43) (2026-12-15)
 
 ### Other changes
