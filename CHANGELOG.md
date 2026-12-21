@@ -1,3 +1,9 @@
+## [0.1.45](https://github.com/zextras/carbonio-search-ui/compare/v0.1.44...v0.1.45) (2026-12-21)
+
+### Other changes
+
+* **deps:** lock file maintenance ([#278](https://github.com/zextras/carbonio-search-ui/issues/278)) ([c7c3075](https://github.com/zextras/carbonio-search-ui/commit/c7c307525ee49a9ad12441c49401c1cff377c79d))
+
 ## [0.1.44](https://github.com/zextras/carbonio-search-ui/compare/v0.1.43...v0.1.44) (2026-12-21)
 
 ### Other changes
