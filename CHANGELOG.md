@@ -1,3 +1,9 @@
+## [0.1.46](https://github.com/zextras/carbonio-search-ui/compare/v0.1.45...v0.1.46) (2026-12-21)
+
+### Other changes
+
+* **deps:** update devdependencies (weekly) ([#277](https://github.com/zextras/carbonio-search-ui/issues/277)) ([01f8b47](https://github.com/zextras/carbonio-search-ui/commit/01f8b4730b3eaceb6db2cd350c9b7dc20e78f3ef))
+
 ## [0.1.45](https://github.com/zextras/carbonio-search-ui/compare/v0.1.44...v0.1.45) (2026-12-21)
 
 ### Other changes
